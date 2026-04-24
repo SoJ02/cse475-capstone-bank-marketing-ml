@@ -1,0 +1,16 @@
+# Python environments
+myenv/
+venv/
+.venv/
+env/
+
+# Python cache/build
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
